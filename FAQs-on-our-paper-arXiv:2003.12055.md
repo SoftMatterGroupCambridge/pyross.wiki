@@ -1,4 +1,4 @@
-A list of Frequently Asked Questions (FAQs) on our [paper](https:  arxiv.org abs 2003.12055). 
+A list of Frequently Asked Questions (FAQs) on our [paper](https://arxiv.org/abs/2003.12055). 
 
 * **I have read with interest your paper “Age-structured impact of social distancing on the COVID-19 epidemic in India”. Can I use your Figure 4 and quotes from the paper in an article I am penning down?**
 
