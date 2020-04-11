@@ -20,5 +20,6 @@ In our paper, the best possible scenarios are considered where the lockdown is i
 SEIR has an additional exposed class E. For some infections, including COVID-19, there is an incubation period during which individuals have been infected but are not yet infectious. SEIR accounts for this. In SEIR, the cases literally have to go from these stages S->E->I->R. Since E->I have a typical N_E-day scale, the infection case will increase in this window. For SIR, there is no such intermediate stage, and thus, the cases start to decline immediately.
 
 
-**Can your model for COVID-19 in India be rerun for my country?**
+**Can your model for COVID-19 in India be implemented for my country?**
+
 Yes, our model can be run for any demographics for which age distributions and contact matrices are available. Please visit the [repository](https://github.com/rajeshrinet/pyross) to have access to code and data. Please create an issue if you post any issues you might have on the tracker in the repository. This will be of help to others with similar queries and free up our time to attend to newer queries.
