@@ -19,7 +19,7 @@ Yes, our model can be run for any demographics for which age distributions and c
 
 
 
-**Why does the number of infected cases decreases instantly in SIR but not in SEIR?**
+* **Why does the number of infected cases decreases instantly in SIR but not in SEIR?**
 
 In our paper, the best possible scenarios are considered where the lockdown is instantaneous and complete. In the SIR model, it implies that the basic reproductive ratio is now less than 1 and the number of cases starts decreasing instantly. 
 
