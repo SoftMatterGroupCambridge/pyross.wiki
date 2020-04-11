@@ -1,4 +1,4 @@
-* **I have read with interest your [paper]([arXiv:2003.12055](https:  arxiv.org abs 2003.12055)) “Age-structured impact of social distancing on the COVID-19 epidemic in India”. Can I use your Figure 4 and quotes from the paper in an article I am penning down?**
+* **I have read with interest your [paper](https:  arxiv.org abs 2003.12055) “Age-structured impact of social distancing on the COVID-19 epidemic in India”. Can I use your Figure 4 and quotes from the paper in an article I am penning down?**
 
 The paper is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). So please cite us appropriately and you are free to use figures and quotes from our paper.
 
