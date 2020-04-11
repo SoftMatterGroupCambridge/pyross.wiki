@@ -17,4 +17,4 @@ Our paper constructs the best possible scenario, that the lockdown is instantane
 
 * **Can your model for COVID-19 in India be implemented for my country?**
 
-Yes, our model can be run for any demographics for which age distributions and contact matrices are available. Please visit the [repository](https://github.com/rajeshrinet/pyross) to have access to code and data. Please create an issue if you post any issues you might have on the tracker in the repository. This will be of help to others with similar queries and free up our time to attend to newer queries.
+Yes, our model can be run for any demographics for which age distributions and contact matrices are available. Please visit the [repository](https://github.com/rajeshrinet/pyross) to have access to code and data. Please post any issues you might have on the [tracker](https://github.com/rajeshrinet/pyross/issues) in the repository. This will be of help to others with similar queries and free up our time to attend to newer queries.
