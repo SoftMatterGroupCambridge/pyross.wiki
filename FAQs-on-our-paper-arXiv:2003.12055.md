@@ -1,3 +1,7 @@
+**I have read with interest your paper “Age-structured impact of social distancing on the COVID-19 epidemic in India”. Can I use your Figure 4 and quotes from the paper in an article I am penning down?**
+
+The paper is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). So please cite us appropriately and you are free to use figures and quotes from our paper.
+
 **What is the role of mathematical models/simulations in fighting the spread of COVID-19?**
 
  A mathematical model can aid in qualitative understanding and quantitative predictions on the spread of the COVID-19. The model predictions should be seen as a warning. But to inform policy, other perspectives, such as economic, medical, social and ethical ones need to be considered in our fight against the spread of COVID-19.
