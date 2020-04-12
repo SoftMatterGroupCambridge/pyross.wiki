@@ -27,8 +27,10 @@ Given the number of queries we receive and our commitment to further mathematica
 
 * *In your paper you choose 10 cases as manageable to stop the lockdown. Can you explain the rationale behind choosing that number?* As explained in the previous answers, social distancing is not a long term solution. It is a way to delay morbidity, mortality, and load on the healthcare system, while a vaccine is found or herd immunity is achieved. We choose the number 10 in our model to allow for the possibility of relaxing the lockdown. As we note towards the end of the paper, we need to consider economic and ethical factors when deciding the lockdown. 
 
-## Reportage
+* *Can you model help inform policy?* Mathematical modeling is being used internationally to inform policy. Our model indicated on the second day of the lockdown that 21 days would be insufficient, which is now confirmed. In that sense, our model has already informed policy. 
 
+## Reportage
+* *There have been several media reports covering your study and explaining the lockdown extension, but without mentioning the limitations of the model* Journalists who have communicated with us individually have clearly understood that we are providing bounds - that is, best-case scenarios. We cannot comment on reporting in which we were not consulted. 
 
 ## Technical details
 
