@@ -1,3 +1,6 @@
+# FAQ on arXiv:2003.12055
+[Main findings](https://github.com/rajeshrinet/pyross/wiki/FAQ-on-arXiv:2003.12055#main-findings) | [Exit strategies](https://github.com/rajeshrinet/pyross/wiki/FAQ-on-arXiv:2003.12055#exit-strategies) | [Techinical details](https://github.com/rajeshrinet/pyross/wiki/FAQ-on-arXiv:2003.12055#technical-details) | [Mathematical modeling](https://github.com/rajeshrinet/pyross/wiki/FAQ-on-arXiv:2003.12055#mathematical-modelling) | [Reportage](https://github.com/rajeshrinet/pyross/wiki/FAQ-on-arXiv:2003.12055#reportage) | [Reuse](https://github.com/rajeshrinet/pyross/wiki/FAQ-on-arXiv:2003.12055#reuse)
+
 ## Message from the authors
 
 This FAQ collects in one place the numerous queries we, the authors (Rajesh Singh and R. Adhikari), have received about our study  **Age-structured impact of social distancing on the COVID-19 epidemic in India**. 
