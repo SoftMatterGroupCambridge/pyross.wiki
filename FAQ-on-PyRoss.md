@@ -28,9 +28,6 @@ where the well-mixed assumption holds. Transmission between these regions can be
 
 * **How do you deal with latent variables** ? We use Gaussian processes to estimate latent variables from observations. This functionality is still under development. 
 
-* **How many lines is your code?** The core is 1194 lines (on 20190412) and each example runs in hundreds of lines. 
-
-
 # Control
 
 * **How do you implement social distancing in compartment models** ? Social distancing measures are implemented by altering the social contact matrices. These are partitioned in contributions from the home, the workplaces, schools, and all other spheres of social contact. The closure of schools corresponds to the setting the school social contact matrices to zero etc. Incomplete closures are implemented by reducing the contacts by a fraction between zero (complete closure) and one (absence of closure). The duration of the social distancing measures is reflected in the duration over which the matrices are altered from their default values. 
