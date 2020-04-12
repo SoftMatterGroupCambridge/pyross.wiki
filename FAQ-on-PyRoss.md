@@ -18,21 +18,21 @@ where the well-mixed assumption holds. Transmission between these regions can be
 
 # Inference
 
-* How do you estimate the model parameters from case data ? 
+* **How do you estimate the model parameters from case data** ? We currently use a least-squares fit to case data to fix the probability of infection on contact and assume that all remaining parameters, such as the rate of recovery, the rate of incubation, etc are known. A Bayesian machine learning method that is able to deal with latent variables and incomplete information is currently under development. This will enable Bayesian forecasting, that is, with Bayesian confidence intervals of morbidity, mortality and the effectiveness of social distancing measures. 
 
 # Prediction
 
-* How do you quantify uncertainties in model forecasts ? 
+* **How do you quantify uncertainties in model forecasts** ? The uncertainties in model forecasts have three sources: the uncertainty in the data to which the model is fit, the resulting uncertainty in the fitted parameters, and the intrinsic stochasticity in the progress of the epidemic. We are developing models that provide Bayesian imputations of the actual number of cases from the observed number of cases. These are then used to provide Bayesian estimates of the parameter uncertainties for a given model. The final uncertainty in the forecast combines both these sources of uncertainty and the intrinsic stochasticity of the progress of the epidemic. 
 
-* How do you quantify uncertainties due to demographic fluctuations ? 
+* **How do you quantify uncertainties due to demographic fluctuations** ? This is relatively straightforward: we sample trajectories from the chemical master equation and obtain their mean and variance. We take the variance about the mean as a measure of uncertainty. 
 
-* How do you deal with latent variables ? 
+* **How do you deal with latent variables** ? We use Gaussian processes to estimate latent variables from observations. This functionality is still under development. 
 
 # Control
 
-* How do you implement social distancing in compartment models ? 
+* **How do you implement social distancing in compartment models** ? Social distancing measures are implemented by altering the social contact matrices. These are partitioned in contributions from the home, the workplaces, schools, and all other spheres of social contact. The closure of schools corresponds to the setting the school social contact matrices to zero etc. Incomplete closures are implemented by reducing the contacts by a fraction between zero (complete closure) and one (absence of closure). The duration of the social distancing measures is reflected in the duration over which the matrices are altered from their default values. 
 
-* Can leaky social distancing be implemented in compartment models ? 
+* **Can leaky social distancing be implemented in compartment models** ? Yes. Public compliance with social distancing directives can be both delayed and incomplete. This "leaky" social distancing (we thank Professor Ashutosh Sharma for this terminology) can be implemented by suitably altering the control functions that alter each contribution to the social contact matrices. 
 
 # Installation 
 
