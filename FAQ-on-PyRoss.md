@@ -37,3 +37,7 @@ where the well-mixed assumption holds. Transmission between these regions can be
 # Installation 
 
 * **What operating  system is needed to install and run PyRoss** ? PyRoss runs on all operating systems once all [requirements](https://github.com/rajeshrinet/pyross#installation) are installed. For Microsoft Windows, additional work may be required as described in [#14](https://github.com/rajeshrinet/pyross/issues/14).
+
+# Reading
+
+* **What reading material do you recommend for mathematical modelling of infectious diseases** ? Mathematical epidemiology is a subject that traces its antecedents to the 18th century, at least to Bernoulli's study of the effects of innoculation on small pox. [Bernoulli's work](https://www.nature.com/articles/35046270?) is prescient and a delight to read. Equally delightful, and full of drama, are the works of Sir Ronald Ross, after whom this library is names. Ross toiled in tropical heat of Calcutta to find that the anopheles mosquito was the vector of malaria. [The Calcutta Chromosome](https://en.wikipedia.org/wiki/The_Calcutta_Chromosome) is science-fiction novel based around Ross's discovery. The modern classic of the subject is the book by Anderson and May. We have found Keeling and Rohani very useful. 
