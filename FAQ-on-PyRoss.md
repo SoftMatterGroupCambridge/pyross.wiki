@@ -18,7 +18,7 @@ where the well-mixed assumption holds. Transmission between these regions can be
 
 # Inference
 
-* **How do you estimate the model parameters from case data** ? We currently use a least-squares fit to case data to fix the probability of infection on contact and assume that all remaining parameters, such as the rate of recovery, the rate of incubation, etc are known. A Bayesian machine learning method that is able to deal with latent variables and incomplete information is currently under development. This will enable Bayesian forecasting, that is, with Bayesian confidence intervals of morbidity, mortality and the effectiveness of social distancing measures. 
+* **How do you estimate the model parameters from case data** ? We currently use a least-squares fit to case data to fix the probability of infection on contact and assume that all remaining parameters, such as the rate of recovery, the rate of incubation, etc are known. A Bayesian machine learning method that is able to deal with latent variables and incomplete information is under development. This will enable Bayesian forecasting, that is, with Bayesian confidence intervals of morbidity, mortality and the effectiveness of social distancing measures. 
 
 # Prediction
 
