@@ -10,7 +10,7 @@ The study is now amongst the **top five most-read COVID-19 papers on** [Research
 
 Given the number of queries we receive and our commitment to further mathematical modeling of the ongoing pandemic, we apologize that we are no longer able to answer email inquiries individually. This FAQ collects questions that have been asked often and provides answers to them. We hope you will find an answer to your query here. Thank you for your interest!
 
-We abide by Sir. David King's code of conduct:  [Rigour, respect and responsibility: A universal ethical code for scientists](https://webarchive.nationalarchives.gov.uk/20070603172611/http://www.dti.gov.uk/science/science-and-society/public_engagement/code/page28030.html). 
+We abide by Sir David King's code of conduct:  [Rigour, respect and responsibility: A universal ethical code for scientists](https://webarchive.nationalarchives.gov.uk/20070603172611/http://www.dti.gov.uk/science/science-and-society/public_engagement/code/page28030.html). 
 
 ## Main findings
 
