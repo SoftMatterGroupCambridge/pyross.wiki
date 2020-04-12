@@ -10,9 +10,10 @@ Given the number of queries we receive and our commitment to further mathematica
 
 ## Reuse
 
-* *Can the figures from the paper and/or extracts from it be used in an article I am writing* ? The paper is released under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license and you are free to use it in manner that is compliant with the license. Practically, this means citing us appropriately. Please use the results of our paper in a responsible manner and, if you edit the figures, please clearly mention that they have been edited. 
+* *Can the figures from the paper and/or extracts from it be used in an article I am writing* ? The paper is released under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license and you are free to use it in a manner that is compliant with the license. Practically, this means citing us appropriately. Please use the results of our paper in a responsible manner and, if you edit the figures, please clearly mention that they have been edited. 
 
 ## Main findings
+* *Can you briefly explain the important findings from this study?* Our main findings are the importance of including age-structure and social-contact structure in modeling the covid19 epidemic in India. The first is necessary because both mortality and morbidity are strongly age-dependent. The second is necessary because transmission depends on the pattern of social contacts between age groups. Our study is the first (and to the best of our knowledge the only one yet) to include these essential aspects. With the most conservative model possible, we predicted on the second day of the lockdown, that 21 days of lockdown would be insufficient. The Prime Minister's announcement of extending the lockdown vindicates our analysis. 
 
 * *What role does mathematical modeling play in fighting the spread of COVID-19*? Broadly speaking, mathematical modeling of the spread of infectious diseases helps us understand, both qualitatively and quantitatively, how the infection will spread through a population. A mathematical model abstracts the immense complexity of this process into equations. A mathematical model can aid in qualitative understanding and quantitative predictions on the spread of the COVID-19. The model predictions should be seen as a warning. But to inform policy, other perspectives, such as economic, medical, social and ethical ones need to be considered in our fight against the spread of COVID-19.
 
@@ -22,7 +23,9 @@ Given the number of queries we receive and our commitment to further mathematica
 
 
 ## Exit strategies
+* *What are the possible exit strategies for India?* There are only two possible exit strategies at the present: sustained social distancing till herd immunity is reached or vaccine is found. The time horizon for either of these options is not less than a year. Mathematical models will become more important, as we have better case data and more testing is conducted, in using evidence-based reasoning to manage the exit strategy from this epidemic.
 
+* *In your paper you choose 10 cases as manageable to stop the lockdown. Can you explain the rationale behind choosing that number?* As explained in the previous answers, social distancing is not a long term solution. It is a way to delay morbidity, mortality, and load on the healthcare system, while a vaccine is found or herd immunity is achieved. We choose the number 10 in our model to allow for the possibility of relaxing the lockdown. As we note towards the end of the paper, we need to consider economic and ethical factors when deciding the lockdown. 
 
 ## Reportage
 
