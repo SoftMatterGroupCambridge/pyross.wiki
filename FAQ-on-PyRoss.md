@@ -34,5 +34,6 @@ where the well-mixed assumption holds. Transmission between these regions can be
 
 * Can leaky social distancing be implemented in compartment models ? 
 
-* **What operation system is needed to install and run PyRoss**?
-PyRoss runs on all operating systems once all [requirements](https://github.com/rajeshrinet/pyross#installation) are installed. For Microsoft windows, it may require some more work as described in [#14](https://github.com/rajeshrinet/pyross/issues/14).
+# Installation 
+
+* **What operating  system is needed to install and run PyRoss** ? PyRoss runs on all operating systems once all [requirements](https://github.com/rajeshrinet/pyross#installation) are installed. For Microsoft Windows, additional work may be required as described in [#14](https://github.com/rajeshrinet/pyross/issues/14).
