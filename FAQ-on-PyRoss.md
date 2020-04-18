@@ -33,7 +33,7 @@ that are required to be resolved. In particular, compartment models can be appli
 
 * **Can leaky social distancing be implemented in compartment models?** Yes. Public compliance with social distancing directives can be both delayed and incomplete. This "leaky" social distancing (we thank Professor Ashutosh Sharma for this terminology) can be implemented by suitably altering the control functions that alter each contribution to the social contact matrices. 
 
-* **Why are the social contact matrices not symmetric?** The social contact matrix `C_{ij}` denotes the average number of contacts made per day by an individual in class `i` with an individual in class `j`. Clearly, the total number of contacts between group `i` to group `j` must equal the total number of contacts from group `j` to group `i`, and thus, `C_{ij}N_i = C_{ji}N_j`. Thus, the reciprocity conditions are indeed satisfied by the social contact matrices. 
+* **Why are the social contact matrices not symmetric?** The social contact matrix `C_{ij}` denotes the average number of contacts made per day by an individual in class `i` with an individual in class `j`. Clearly, the total number of contacts between group `i` to group `j` must equal the total number of contacts from group `j` to group `i`, and thus, `N_iC_{ij} = N_jC_{ji}`.  
 
 
 # Installation 
