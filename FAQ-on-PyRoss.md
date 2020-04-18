@@ -34,6 +34,11 @@ where the well-mixed assumption holds. Transmission between these regions can be
 
 * **Can leaky social distancing be implemented in compartment models** ? Yes. Public compliance with social distancing directives can be both delayed and incomplete. This "leaky" social distancing (we thank Professor Ashutosh Sharma for this terminology) can be implemented by suitably altering the control functions that alter each contribution to the social contact matrices. 
 
+* **Why are the social contact matrices not symmetric?** 
+The social contact matrix `C_{ij}` denotes the average number of contacts made per day by an individual in class `i` with an individual in class `j`. Clearly, the total number of contacts between group `i` to group `j` must equal the total number of contacts from group `j` to group `i`, and thus, `C_{ij}N_i = C_{ji}N_j`.  
+
+is the actual number of people from group j that an individual from group i will come into contact with in a day, and that's O(1) because there's a fixed number people one person can realistically see in a day. That's why we divide C_{ij} by N_j to get the average number of encounters between an individual of group i and an individual of group j. So this means that C_{ij}/N_j must be a symmetric matrix?
+
 # Installation 
 
 * **What operating  system is needed to install and run PyRoss** ? PyRoss runs on all operating systems once all [requirements](https://github.com/rajeshrinet/pyross#installation) are installed. For Microsoft Windows, additional work may be required as described in [#14](https://github.com/rajeshrinet/pyross/issues/14).
