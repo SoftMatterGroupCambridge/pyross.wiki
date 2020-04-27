@@ -17,7 +17,9 @@ that are required to be resolved. In particular, compartment models can be appli
 
 # Inference
 
-* **How do you estimate the model parameters from case data?** We currently use the least-squares fit to case data to fix the probability of infection on contact and assume that all remaining parameters, such as the rate of recovery, the rate of incubation, etc are known. A Bayesian machine learning method that is able to deal with latent variables and incomplete information is under development. This will enable Bayesian forecasting, that is, with Bayesian confidence intervals of morbidity, mortality and the effectiveness of social distancing measures. 
+* **How do you estimate the model parameters from case data?** We use Gaussian progress regression, with kernels that are adapted to the dynamics of each epidemiological model under consideration. This is considerably faster that Markov chain Monte Carlo and provides estimates whose uncertainty is comparable to other contributions from both data and model uncertainties. Our method deals with incomplete information by marginalisation over latent 
+and uncertainly observed compartment. Posterior estimates of parameters given the data are fed into the epidemiological model to obtain forecasts with Bayesian confidence intervals of morbidity, mortality and the efficacy  of social distancing measures. 
+
 
 # Prediction
 
@@ -25,7 +27,7 @@ that are required to be resolved. In particular, compartment models can be appli
 
 * **How do you quantify uncertainties due to demographic fluctuations?** This is relatively straightforward: we sample trajectories from the chemical master equation and obtain their mean and variance. We take the variance about the mean as a measure of uncertainty. 
 
-* **How do you deal with latent variables?** We use Gaussian processes to estimate latent variables from observations. This functionality is still under development. 
+* **How do you deal with latent variables?** We use model-adapted Gaussian processes to estimate latent variables from observations. 
 
 # Control
 
