@@ -19,7 +19,7 @@ that are required to be resolved. In particular, compartment models can be appli
 # Inference
 
 * **How do you estimate the model parameters from case data?** We use Gaussian progress regression, with kernels that are adapted to the dynamics of each epidemiological model under consideration. This is considerably faster that Markov chain Monte Carlo and provides estimates whose uncertainty is comparable to other contributions from both data and model uncertainties. Our method deals with incomplete information by marginalisation over latent 
-and uncertainly observed compartment. Posterior estimates of parameters given the data are fed into the epidemiological model to obtain forecasts with Bayesian confidence intervals of morbidity, mortality and the efficacy  of social distancing measures. 
+and uncertainly observed compartment variables. Posterior estimates of parameters given the data are fed into the epidemiological model to obtain forecasts with Bayesian confidence intervals of morbidity, mortality and the efficacy  of social distancing measures. 
 
 
 # Prediction
@@ -45,4 +45,4 @@ and uncertainly observed compartment. Posterior estimates of parameters given th
 
 # Reading
 
-* **What reading material do you recommend for mathematical modeling of infectious diseases?** Mathematical epidemiology is a subject that traces its antecedents to the 18th century, at least to Bernoulli's study of the effects of inoculation on smallpox. [Bernoulli's work](https://www.nature.com/articles/35046270?) is prescient and a delight to read. Equally delightful, and full of drama, are the works of Sir Ronald Ross, after whom this library is named. Ross toiled in the tropical heat of Calcutta to find that the anopheles mosquito was the vector of malaria. [The Calcutta Chromosome](https://en.wikipedia.org/wiki/The_Calcutta_Chromosome) is a science-fiction novel based around Ross's discovery. The modern classic of the subject is the book by Anderson and May. We have found Keeling and Rohani very useful. 
+* **What reading material do you recommend for mathematical modeling of infectious diseases?** Mathematical epidemiology is a subject that traces its antecedents to the 18th century, at least to Bernoulli's study of the effects of inoculation on smallpox. [Bernoulli's work](https://www.nature.com/articles/35046270?) is prescient and a delight to read. Equally delightful, and full of drama (and poetry!), are the works of Sir Ronald Ross, after whom this library is named. Ross toiled in the tropical heat of Calcutta to find that the anopheles mosquito was the vector of malaria. [The Calcutta Chromosome](https://en.wikipedia.org/wiki/The_Calcutta_Chromosome) is a science-fiction novel centered around Ross's discovery. Standard texts in mathematical epidemiology are Bailey (1975), Anderson and May (1991), Diekmann and Heesterbeek (2000), and Keeling and Rohani (2008). 
